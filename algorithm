@@ -1,0 +1,9 @@
+Algorithm FindMaxElement(A, n)
+Input: Array A of size n
+Output: Maximum element in A
+
+1. Set max = A[0]
+2. For i = 1 to n-1 do
+      if A[i] > max then
+           max = A[i]
+3. Return max
